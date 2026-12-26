@@ -2,10 +2,6 @@
   <img src="./assets/hero-banner.svg" alt="Animated pixel mosaic portrait and MONDRITA banner" />
 </div>
 
-<div align="center">
-  <img src="./assets/about-gitlog.svg" alt="About Mondrita Dutta git log graph" />
-</div>
-
 <p align="center">
   <a href="https://linkedin.com/in/mondrita-dutta"><img src="https://img.shields.io/badge/LinkedIn-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
   <a href="https://x.com/MondritaDutta"><img src="https://img.shields.io/badge/X-000000.svg?style=for-the-badge&logo=X&logoColor=white" alt="X" /></a>
