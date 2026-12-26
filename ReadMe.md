@@ -1,14 +1,10 @@
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:050814,50:0f172a,100:1e1b4b&height=180&section=header&text=Mondrita%20Dutta&fontSize=42&fontColor=e2e8f0&animation=fadeIn&fontAlignY=36&desc=CS%20Undergrad%20%7C%20AI%20Agents%20%E2%80%A2%20Machine%20Learning%20%E2%80%A2%20Web3&descSize=16&descAlignY=60&descColor=70a5fd" alt="Header Banner" />
+  <img src="./assets/hero-banner.svg" alt="Animated pixel mosaic portrait and MONDRITA banner" />
 </div>
 
 <div align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=38BDF8&center=true&vCenter=true&width=650&lines=Building+AI+Agents+%26+Voice-Interactive+Dev+Tools;FastAPI+%2B+Gemini+API+%2B+Gemma+%2B+Web3;Narula+Institute+of+Technology+'29+%7C+CGPA+9.3%2F10" alt="Typing SVG" />
+  <img src="./assets/about-gitlog.svg" alt="About Mondrita Dutta git log graph" />
 </div>
-
-<p align="center">
-  Undergraduate Computer Science & Engineering student at <b>Narula Institute of Technology</b> (2025–2029, CGPA: 9.3/10) focused on <b>AI agents, voice-interactive developer tools, foundational machine learning, and Web3</b>. Experienced in building structured <b>FastAPI</b> backends with the <b>Gemini API</b>, backed by a strong foundation in <b>C, C++, Python, and DSA</b>.
-</p>
 
 <p align="center">
   <a href="https://linkedin.com/in/mondrita-dutta"><img src="https://img.shields.io/badge/LinkedIn-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
