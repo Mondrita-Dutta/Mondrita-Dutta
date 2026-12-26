@@ -410,7 +410,7 @@
   <rect x="824.0" y="117.8" width="11.2" height="11.2" rx="2.6" fill="#221233" stroke="#3b1d54" stroke-width="0.5"><animate attributeName="opacity" values="1;1;0;0;1;1" keyTimes="0;0.3842;0.3896;0.955;0.992;1" dur="24.0s" repeatCount="indefinite" /></rect>
   <rect x="824.0" y="132.4" width="11.2" height="11.2" rx="2.6" fill="#221233" stroke="#3b1d54" stroke-width="0.5"><animate attributeName="opacity" values="1;1;0;0;1;1" keyTimes="0;0.6383;0.6438;0.955;0.992;1" dur="24.0s" repeatCount="indefinite" /></rect>
   <rect x="824.0" y="147.0" width="11.2" height="11.2" rx="2.6" fill="#221233" stroke="#3b1d54" stroke-width="0.5"><animate attributeName="opacity" values="1;1;0;0;1;1" keyTimes="0;0.6425;0.6479;0.955;0.992;1" dur="24.0s" repeatCount="indefinite" /></rect>
-  <rect x="824.0" y="161.6" width="11.2" height="11.2" rx="2.6" fill="#5c267d" stroke="#a855f7" stroke-width="0.6" />
+  <rect x="824.0" y="161.6" width="11.2" height="11.2" rx="2.6" fill="#b45309" stroke="#f59e0b" stroke-width="0.6" />
 
   <!-- Animated Marigold & Ice-Silver Fish -->
   <g>

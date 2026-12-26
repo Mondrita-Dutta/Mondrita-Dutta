@@ -32,12 +32,12 @@ jobs:
           GITHUB_USERNAME: ${{ github.repository_owner }}
         run: python .github/scripts/generate_profile_svgs.py
 
-      - name: Commit & Push updated SVG
+      - name: Commit & Push updated SVGs
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add assets/fish-empty-days.svg
+          git add assets/fish-empty-days.svg assets/contrib-activity-graph.svg
           if ! git diff --staged --quiet; then
-            git commit -m "chore: refresh empty-day fish SVG"
+            git commit -m "chore: refresh fish and contribution graph SVGs"
             git push
           fi

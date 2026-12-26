@@ -52,7 +52,10 @@
 ![Jupyter](https://img.shields.io/badge/Jupyter-Notebooks-F37626?style=flat&logo=jupyter&logoColor=white)
 ![XAMPP](https://img.shields.io/badge/XAMPP-Local%20Server-FB7A24?style=flat&logo=xampp&logoColor=white)
 ![Composer](https://img.shields.io/badge/Composer-Dependency%20Manager-885630?style=flat&logo=composer&logoColor=white)
+<br/>
 ![Canva](https://img.shields.io/badge/Canva-Digital%20Design-00C4CC?style=flat&logo=canva&logoColor=white)
+![Vercel](https://img.shields.io/badge/Vercel-Deployment-000000?style=flat&logo=vercel&logoColor=white)
+![Render](https://img.shields.io/badge/Render-Cloud%20Hosting-46E3B7?style=flat&logo=render&logoColor=0e0714)
 
 </div>
 
@@ -105,11 +108,18 @@
   <img src="https://streak-stats.demolab.com/?user=Mondrita-Dutta&background=135,0E0714,1C0C2B,2E1240&border=4A1D66&stroke=4A1D66&ring=FBBF24&fire=F59E0B&currStreakNum=EEF2F7&sideNums=E2E8F0&currStreakLabel=FBBF24&sideLabels=FBBF24&dates=CBD5E1" alt="GitHub Streak" />
 </div>
 
+<br/>
+
+<div align="center">
+  <img src="./assets/contrib-activity-graph.svg" alt="Mondrita's Contribution Graph" />
+</div>
+
 ---
 
 <div align="center">
 
-> *"It's better to face a difficult truth than to live comfortably with a beautiful lie."*
+  <h3><i>"It's better to face a difficult truth than to live comfortably with a beautiful lie."</i></h3>
+  <p><b>— Anonymous</b></p>
 
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:b45309,50:f59e0b,100:fbbf24&height=100&section=footer" alt="Footer Banner" />
 </div>

@@ -586,15 +586,168 @@ def generate_fish_svg(grid: List[List[dict]], cal: dict) -> str:
 '''
 
 
+def generate_activity_graph_svg(grid: List[List[dict]]) -> str:
+    """Generate a smooth Marigold spline Contribution Graph over the last 31 days."""
+    all_days = sorted((d for col in grid for d in col if d["level"] >= 0), key=lambda d: d["date"])
+    recent = all_days[-31:] if len(all_days) >= 31 else all_days
+    if not recent:
+        recent = [{"date": "2026-12-26", "count": 0, "level": 0}]
+
+    w, h = 900, 310
+    pad_l, pad_r, pad_t, pad_b = 76, 36, 68, 56
+    plot_w = w - pad_l - pad_r
+    plot_h = h - pad_t - pad_b
+    y_zero = pad_t + plot_h
+
+    max_val = max(d["count"] for d in recent)
+    y_max = max(5, ((max_val + 1) // 2) * 2 if max_val > 5 else 6)
+    n = len(recent)
+    step_x = plot_w / max(1, n - 1)
+
+    pts: List[Tuple[float, float, dict]] = []
+    for i, d in enumerate(recent):
+        px = round(pad_l + i * step_x, 2)
+        py = round(y_zero - (d["count"] / y_max) * plot_h, 2)
+        pts.append((px, py, d))
+
+    # Horizontal gridlines & Y ticks
+    ticks = 5 if y_max <= 10 else 5
+    grid_lines: List[str] = []
+    for t in range(ticks + 1):
+        val = round((y_max / ticks) * t)
+        gy = round(y_zero - (val / y_max) * plot_h, 2)
+        grid_lines.append(
+            f'  <line x1="{pad_l}" y1="{gy}" x2="{w - pad_r}" y2="{gy}" stroke="#3b1854" stroke-width="0.9" opacity="0.65" />'
+        )
+        grid_lines.append(
+            f'  <text x="{pad_l - 12}" y="{gy + 4}" text-anchor="end" fill="#cbd5e1" font-size="11" font-family="Segoe UI, Ubuntu, sans-serif">{val}</text>'
+        )
+
+    # Vertical gridlines & Day labels
+    for i, (px, _, d) in enumerate(pts):
+        grid_lines.append(
+            f'  <line x1="{px}" y1="{pad_t}" x2="{px}" y2="{y_zero}" stroke="#3b1854" stroke-width="0.8" opacity="0.45" />'
+        )
+        day_num = d["date"][-2:].lstrip("0") or "0"
+        grid_lines.append(
+            f'  <text x="{px}" y="{y_zero + 20}" text-anchor="middle" fill="#cbd5e1" font-size="10.5" font-family="Segoe UI, Ubuntu, sans-serif">{day_num}</text>'
+        )
+
+    # Smooth Catmull-Rom -> Cubic Bezier spline clamped to [pad_t, y_zero]
+    coords = [(px, py) for px, py, _ in pts]
+    if len(coords) == 1:
+        line_d = f"M {coords[0][0]},{coords[0][1]}"
+    else:
+        segs = [f"M {coords[0][0]},{coords[0][1]}"]
+        for i in range(len(coords) - 1):
+            p0 = coords[i - 1] if i > 0 else coords[i]
+            p1 = coords[i]
+            p2 = coords[i + 1]
+            p3 = coords[i + 2] if i + 2 < len(coords) else coords[i + 1]
+
+            c1x = round(p1[0] + (p2[0] - p0[0]) / 6.0, 2)
+            c1y = round(max(pad_t, min(y_zero, p1[1] + (p2[1] - p0[1]) / 6.0)), 2)
+            c2x = round(p2[0] - (p3[0] - p1[0]) / 6.0, 2)
+            c2y = round(max(pad_t, min(y_zero, p2[1] - (p3[1] - p1[1]) / 6.0)), 2)
+            segs.append(f"C {c1x},{c1y} {c2x},{c2y} {p2[0]},{p2[1]}")
+        line_d = " ".join(segs)
+
+    area_d = f"{line_d} L {coords[-1][0]},{y_zero} L {coords[0][0]},{y_zero} Z"
+
+    # Data point dots
+    dots: List[str] = []
+    peak_idx = max(range(len(pts)), key=lambda i: pts[i][2]["count"])
+    for i, (px, py, d) in enumerate(pts):
+        if i == peak_idx and d["count"] > 0:
+            dots.append(
+                f'  <circle cx="{px}" cy="{py}" r="5" fill="#fde68a" stroke="#f59e0b" stroke-width="2" class="peakDot" />'
+            )
+        else:
+            r_dot = "3.4" if d["count"] > 0 else "2.5"
+            fill_dot = "#fde68a" if d["count"] > 0 else "#f59e0b"
+            dots.append(
+                f'  <circle cx="{px}" cy="{py}" r="{r_dot}" fill="{fill_dot}" stroke="#b45309" stroke-width="1" />'
+            )
+
+    total_31 = sum(d["count"] for d in recent)
+
+    return f'''<svg xmlns="http://www.w3.org/2000/svg" width="900" height="310" viewBox="0 0 900 310" role="img" aria-label="{USERNAME} Contribution Activity Graph in Marigold">
+  <defs>
+    <linearGradient id="agBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0e0714" />
+      <stop offset="55%" stop-color="#1c0c2b" />
+      <stop offset="100%" stop-color="#2e1240" />
+    </linearGradient>
+    <linearGradient id="agArea" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#fbbf24" stop-opacity="0.42" />
+      <stop offset="65%" stop-color="#f59e0b" stop-opacity="0.12" />
+      <stop offset="100%" stop-color="#0e0714" stop-opacity="0" />
+    </linearGradient>
+    <linearGradient id="agStroke" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#d97706" />
+      <stop offset="50%" stop-color="#fbbf24" />
+      <stop offset="100%" stop-color="#fde68a" />
+    </linearGradient>
+    <filter id="marigoldGlow" x="-10%" y="-20%" width="120%" height="140%">
+      <feGaussianBlur stdDeviation="3.2" result="blur" />
+      <feMerge>
+        <feMergeNode in="blur" />
+        <feMergeNode in="SourceGraphic" />
+      </feMerge>
+    </filter>
+  </defs>
+  <style>
+    @keyframes drawLine {{
+      from {{ stroke-dashoffset: 1600; }}
+      to {{ stroke-dashoffset: 0; }}
+    }}
+    @keyframes peakPulse {{
+      0%, 100% {{ r: 4.5; opacity: 0.9; }}
+      50% {{ r: 6.5; opacity: 1; }}
+    }}
+    .agLine {{
+      stroke-dasharray: 1600;
+      animation: drawLine 2.4s ease-out forwards;
+    }}
+    .peakDot {{ animation: peakPulse 2.4s ease-in-out infinite; }}
+  </style>
+
+  <!-- Dark Aubergine Gradient Frame -->
+  <rect x="1" y="1" width="898" height="308" rx="16" fill="url(#agBg)" stroke="#4a1d66" stroke-width="1.5" />
+
+  <!-- Title & Pill -->
+  <text x="450" y="34" text-anchor="middle" fill="#fbbf24" font-size="18" font-weight="700" font-family="Segoe UI, Ubuntu, sans-serif">Mondrita&apos;s Contribution Graph</text>
+  <text x="450" y="52" text-anchor="middle" fill="#cbd5e1" font-size="11.5" font-family="Segoe UI, Ubuntu, sans-serif">Last {n} Days · {total_31} Contributions</text>
+
+  <!-- Grid & Axis Ticks -->
+{chr(10).join(grid_lines)}
+
+  <!-- Axis Labels -->
+  <text x="24" y="{pad_t + plot_h / 2}" text-anchor="middle" transform="rotate(-90 24 {pad_t + plot_h / 2})" fill="#fbbf24" font-size="11.5" font-weight="600" font-family="Segoe UI, Ubuntu, sans-serif">Contributions</text>
+  <text x="{pad_l + plot_w / 2}" y="{h - 14}" text-anchor="middle" fill="#fbbf24" font-size="11.5" font-weight="600" font-family="Segoe UI, Ubuntu, sans-serif">Days</text>
+
+  <!-- Area & Glowing Marigold Spline -->
+  <path d="{area_d}" fill="url(#agArea)" />
+  <path d="{line_d}" fill="none" stroke="#f59e0b" stroke-width="5.5" stroke-linecap="round" opacity="0.28" filter="url(#marigoldGlow)" />
+  <path d="{line_d}" fill="none" stroke="url(#agStroke)" stroke-width="2.8" stroke-linecap="round" class="agLine" />
+
+  <!-- Data Points -->
+{chr(10).join(dots)}
+</svg>
+'''
+
+
 def main() -> None:
     ASSETS_DIR.mkdir(parents=True, exist_ok=True)
     grid, total_contribs = fetch_contributions(USERNAME)
     cal = compute_calendar_metrics(grid)
 
     fish_svg = generate_fish_svg(grid, cal)
+    activity_svg = generate_activity_graph_svg(grid)
     (ASSETS_DIR / "fish-empty-days.svg").write_text(fish_svg, encoding="utf-8")
+    (ASSETS_DIR / "contrib-activity-graph.svg").write_text(activity_svg, encoding="utf-8")
     print(
-        f"Generated fish SVG for {USERNAME}: "
+        f"Generated SVGs for {USERNAME}: "
         f"contribs={total_contribs}, active={cal['active_days']}, empty={cal['empty_days']}"
     )
 
