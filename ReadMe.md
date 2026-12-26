@@ -15,48 +15,42 @@
 
 ---
 
-## 💻 Tech Stack
+<div align="center">
 
-**Languages & Core**
-<br/>
-![C](https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white)
-![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)
-![JavaScript](https://img.shields.io/badge/JavaScript-323330?style=for-the-badge&logo=javascript&logoColor=F7DF1E)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white)
+### 💻 Programming Languages, Full-Stack & Web3
 
-**AI, Machine Learning & Data**
-<br/>
-![Google Gemini](https://img.shields.io/badge/Gemini%20%2F%20Gemma-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white)
-![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
-![scikit-learn](https://img.shields.io/badge/Scikit--Learn-F7931E?style=for-the-badge&logo=scikit-learn&logoColor=white)
-![Matplotlib](https://img.shields.io/badge/Matplotlib-11557c?style=for-the-badge&logo=python&logoColor=white)
-![Seaborn](https://img.shields.io/badge/Seaborn-3776AB?style=for-the-badge&logo=python&logoColor=white)
+<img src="https://skillicons.dev/icons?i=py,c,cpp,js,ts,html,css,react,nextjs,fastapi,mongodb,mysql,solidity&perline=7" alt="Programming Languages and Full-Stack Icons" />
 
-**Backend, Web & Web3**
-<br/>
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![Next JS](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=next.js&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-4EA94B?style=for-the-badge&logo=mongodb&logoColor=white)
-![Stellar](https://img.shields.io/badge/Stellar-000000?style=for-the-badge&logo=stellar&logoColor=white)
-![Solidity](https://img.shields.io/badge/Solidity-363636?style=for-the-badge&logo=solidity&logoColor=white)
+**Core:** C · C++ · Python · TypeScript · **Full-Stack & Web3:** React · Next.js · FastAPI · MongoDB · SQL · Stellar
 
-**Tools, Environments & Design**
 <br/>
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
-![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white)
-![XAMPP](https://img.shields.io/badge/XAMPP-FB7A24?style=for-the-badge&logo=xampp&logoColor=white)
-![Composer](https://img.shields.io/badge/Composer-885630?style=for-the-badge&logo=composer&logoColor=white)
-![Figma](https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white)
-![Canva](https://img.shields.io/badge/Canva-00C4CC?style=for-the-badge&logo=canva&logoColor=white)
+
+### 🐍 AI, ML & Python Libraries
+
+![NumPy](https://img.shields.io/badge/NumPy-Numerical%20Computing-013243?style=flat&logo=numpy&logoColor=white)
+![Pandas](https://img.shields.io/badge/Pandas-Data%20Analysis-150458?style=flat&logo=pandas&logoColor=white)
+![Scikit-Learn](https://img.shields.io/badge/Scikit--Learn-Machine%20Learning-F7931E?style=flat&logo=scikit-learn&logoColor=white)
+![Matplotlib](https://img.shields.io/badge/Matplotlib-Data%20Visualization-11557C?style=flat&logo=python&logoColor=white)
+<br/>
+![Seaborn](https://img.shields.io/badge/Seaborn-Statistical%20Plots-3776AB?style=flat&logo=python&logoColor=white)
+![Gemini / Gemma](https://img.shields.io/badge/Gemini%20%2F%20Gemma-AI%20%26%20LLMs-8E75B2?style=flat&logo=googlegemini&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-REST%20APIs-009688?style=flat&logo=fastapi&logoColor=white)
+![Stellar](https://img.shields.io/badge/Stellar-Web3%20%26%20dApps-1A1B27?style=flat&logo=stellar&logoColor=white)
+
+<br/>
+
+### 🧰 Developer Tools & Platforms
+
+<img src="https://skillicons.dev/icons?i=vscode,git,github,docker,figma,vercel&perline=6" alt="Developer Tools and Platforms Icons" />
+
+<br/>
+
+![Jupyter](https://img.shields.io/badge/Jupyter-Notebooks-F37626?style=flat&logo=jupyter&logoColor=white)
+![XAMPP](https://img.shields.io/badge/XAMPP-Local%20Server-FB7A24?style=flat&logo=xampp&logoColor=white)
+![Composer](https://img.shields.io/badge/Composer-Dependency%20Manager-885630?style=flat&logo=composer&logoColor=white)
+![Canva](https://img.shields.io/badge/Canva-Digital%20Design-00C4CC?style=flat&logo=canva&logoColor=white)
+
+</div>
 
 ---
 
@@ -112,8 +106,8 @@
 
 ---
 
-### ✍️ Random Dev Quote
-
 <div align="center">
-  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight" alt="Random Dev Quote" />
+
+> *"It's better to face a difficult truth than to live comfortably with a beautiful lie."*
+
 </div>
