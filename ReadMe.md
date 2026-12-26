@@ -19,14 +19,6 @@
 
 ---
 
-## 🏙️ 3D Contribution City & Live Stats
-
-<div align="center">
-  <img src="./assets/contrib-city-3d.svg" alt="3D Contribution City and Stats" />
-</div>
-
----
-
 ## 🐟 Empty-Day Hunter
 
 <div align="center">

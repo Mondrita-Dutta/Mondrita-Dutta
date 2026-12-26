@@ -590,17 +590,12 @@ def main() -> None:
     ASSETS_DIR.mkdir(parents=True, exist_ok=True)
     grid, total_contribs = fetch_contributions(USERNAME)
     cal = compute_calendar_metrics(grid)
-    stats = fetch_profile_stats(USERNAME)
 
-    city_svg = generate_city_svg(grid, total_contribs, cal, stats)
     fish_svg = generate_fish_svg(grid, cal)
-
-    (ASSETS_DIR / "contrib-city-3d.svg").write_text(city_svg, encoding="utf-8")
     (ASSETS_DIR / "fish-empty-days.svg").write_text(fish_svg, encoding="utf-8")
     print(
-        f"Generated SVGs for {USERNAME}: "
-        f"contribs={total_contribs}, active={cal['active_days']}, empty={cal['empty_days']}, "
-        f"longest_streak={cal['longest_streak']}, peak={cal['peak_count']}"
+        f"Generated fish SVG for {USERNAME}: "
+        f"contribs={total_contribs}, active={cal['active_days']}, empty={cal['empty_days']}"
     )
 
 
