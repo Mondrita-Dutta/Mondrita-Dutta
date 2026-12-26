@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="436" height="152" viewBox="0 0 436 152" role="img" aria-label="DSA-in-cpp project card">
+  <defs>
+    <linearGradient id="bg_dsa-in-cpp" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0e0714" />
+      <stop offset="55%" stop-color="#1c0c2b" />
+      <stop offset="100%" stop-color="#2e1240" />
+    </linearGradient>
+    <radialGradient id="glow_dsa-in-cpp" cx="92%" cy="12%" r="45%">
+      <stop offset="0%" stop-color="#f59e0b" stop-opacity="0.14" />
+      <stop offset="100%" stop-color="#0e0714" stop-opacity="0" />
+    </radialGradient>
+  </defs>
+
+  <!-- Card Surface -->
+  <rect x="1" y="1" width="434" height="150" rx="14" fill="url(#bg_dsa-in-cpp)" stroke="#4a1d66" stroke-width="1.4" />
+  <rect x="1" y="1" width="434" height="150" rx="14" fill="url(#glow_dsa-in-cpp)" />
+
+  <!-- Top Accent Bar -->
+  <rect x="22" y="1" width="64" height="2.4" rx="1.2" fill="#fbbf24" />
+
+  <!-- Repo Icon + Project Name -->
+  <g transform="translate(22, 23)" fill="#fbbf24">
+    <path fill-rule="evenodd" d="M2 2.5A2.5 2.5 0 014.5 0h8.75a.75.75 0 01.75.75v12.5a.75.75 0 01-.75.75h-2.5a.75.75 0 110-1.5h1.75v-2h-8a1 1 0 00-.714 1.7.75.75 0 01-1.072 1.05A2.495 2.495 0 012 11.5v-9zm10.5-1V9h-8c-.356 0-.694.074-1 .208V2.5a1 1 0 011-1h8zM5 12.25v3.25a.25.25 0 00.4.2l1.45-1.087a.25.25 0 01.3 0L8.6 15.7a.25.25 0 00.4-.2v-3.25a.25.25 0 00-.25-.25h-3.5a.25.25 0 00-.25.25z" />
+  </g>
+  <text x="44" y="36" fill="#fbbf24" font-size="16" font-weight="700" font-family="Segoe UI, Ubuntu, sans-serif">DSA-in-cpp</text>
+
+  <!-- Domain Pill -->
+  <rect x="273" y="19" width="141" height="22" rx="11" fill="#160a22" stroke="#5c267d" stroke-width="1" />
+  <text x="343.5" y="33.5" text-anchor="middle" fill="#e2e8f0" font-size="10.5" font-weight="600" font-family="Segoe UI, Ubuntu, sans-serif">Algorithms · Core</text>
+
+  <!-- Description -->
+  <text x="22" y="68" fill="#cbd5e1" font-size="12.5" font-family="Segoe UI, Ubuntu, sans-serif">Structured Data Structures &amp; Algorithms solutions</text>
+  <text x="22" y="87" fill="#cbd5e1" font-size="12.5" font-family="Segoe UI, Ubuntu, sans-serif">and problem-solving implementations in C &amp; C++.</text>
+
+  <!-- Divider -->
+  <line x1="22" y1="104" x2="414" y2="104" stroke="#3b1854" stroke-width="1" />
+
+  <!-- Tech Stack & Action -->
+  <circle cx="27" cy="124" r="4.2" fill="#f472b6" />
+  <text x="38" y="128" fill="#e2e8f0" font-size="11.5" font-weight="500" font-family="Segoe UI, Ubuntu, sans-serif">C++ · C · Problem Solving</text>
+  <text x="414" y="127" text-anchor="end" fill="#94a3b8" font-size="10.5" font-weight="600" font-family="Segoe UI, Ubuntu, sans-serif">View Repo →</text>
+</svg>

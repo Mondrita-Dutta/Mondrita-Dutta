@@ -60,16 +60,26 @@
 
 ## 🚀 Featured Projects
 
-| Project | Domain | Description | Links |
-| :--- | :--- | :--- | :--- |
-| **[TrueTrace](https://github.com/Mondrita-Dutta/TrueTrace)** | Web3 / Stellar | Supply chain verification platform on the Stellar blockchain for product authenticity & lifecycle tracking | [Repo](https://github.com/Mondrita-Dutta/TrueTrace) · [Live](https://true-trace-phi.vercel.app) |
-| **[GitaGuide](https://github.com/Mondrita-Dutta/GitaGuide)** | AI / Google Gemma | Educational AI assistant powered by Google's Gemma model for Bhagavad Gita insights | [Repo](https://github.com/Mondrita-Dutta/GitaGuide) |
-| **[AKASHVANI](https://github.com/Mondrita-Dutta/AKASHVANI)** | AI / Machine Learning | Early-warning platform for heavy rainfall, flood risk, and potential inundation | [Repo](https://github.com/Mondrita-Dutta/AKASHVANI) |
-| **[Ripple-AI](https://github.com/Mondrita-Dutta/Ripple-AI)** | AI / Full-Stack | Narrative intelligence & lore-aware storytelling workspace (`Python`, `TypeScript`, `Docker`) | [Repo](https://github.com/Mondrita-Dutta/Ripple-AI) |
-| **[QuietSignal](https://github.com/Mondrita-Dutta/QuietSignal)** | Web3 / Zero-Knowledge | Zero-knowledge broadcast network for private signaling built on Midnight | [Repo](https://github.com/Mondrita-Dutta/QuietSignal) · [Live](https://quiet-signal-bice.vercel.app) |
-| **[Learn2Earn](https://github.com/Mondrita-Dutta/Learn2Earn)** | EdTech / Web3 | Gamified AI learning platform with XP, badges, leaderboards, and blockchain rewards | [Repo](https://github.com/Mondrita-Dutta/Learn2Earn) |
-| **[stellarpay-lite](https://github.com/Mondrita-Dutta/stellarpay-lite)** | Web3 / dApp | Lightweight, beginner-friendly decentralized app built on the Stellar Testnet | [Repo](https://github.com/Mondrita-Dutta/stellarpay-lite) · [Live](https://stellar-pay-lite.vercel.app) |
-| **[DSA-in-cpp](https://github.com/Mondrita-Dutta/DSA-in-cpp)** | Algorithms | Data Structures & Algorithms implementations in C/C++ | [Repo](https://github.com/Mondrita-Dutta/DSA-in-cpp) |
+<div align="center">
+  <a href="https://github.com/Mondrita-Dutta/TrueTrace"><img width="49%" src="./assets/projects/truetrace.svg" alt="TrueTrace" /></a>
+  <a href="https://github.com/Mondrita-Dutta/GitaGuide"><img width="49%" src="./assets/projects/gitaguide.svg" alt="GitaGuide AI" /></a>
+  <br/>
+  <a href="https://github.com/Mondrita-Dutta/AKASHVANI"><img width="49%" src="./assets/projects/akashvani.svg" alt="AKASHVANI" /></a>
+  <a href="https://github.com/Mondrita-Dutta/Ripple-AI"><img width="49%" src="./assets/projects/ripple-ai.svg" alt="Ripple-AI" /></a>
+  <br/>
+  <a href="https://github.com/Mondrita-Dutta/QuietSignal"><img width="49%" src="./assets/projects/quietsignal.svg" alt="QuietSignal" /></a>
+  <a href="https://github.com/Mondrita-Dutta/Learn2Earn"><img width="49%" src="./assets/projects/learn2earn.svg" alt="Learn2Earn" /></a>
+  <br/>
+  <a href="https://github.com/Mondrita-Dutta/stellarpay-lite"><img width="49%" src="./assets/projects/stellarpay-lite.svg" alt="StellarPay Lite" /></a>
+  <a href="https://github.com/Mondrita-Dutta/DSA-in-cpp"><img width="49%" src="./assets/projects/dsa-in-cpp.svg" alt="DSA-in-cpp" /></a>
+</div>
+
+<p align="center">
+  <b>Live Deployments:</b>
+  <a href="https://true-trace-phi.vercel.app">TrueTrace</a> ·
+  <a href="https://quiet-signal-bice.vercel.app">QuietSignal</a> ·
+  <a href="https://stellar-pay-lite.vercel.app">StellarPay Lite</a>
+</p>
 
 ---
 
@@ -86,7 +96,7 @@
 
 <div align="center">
   <img height="180em" src="https://github-readme-stats-fast.vercel.app/api?username=Mondrita-Dutta&show_icons=true&bg_color=135,0e0714,1c0c2b,2e1240&title_color=fbbf24&text_color=e2e8f0&icon_color=f59e0b&border_color=4a1d66&include_all_commits=true&count_private=true" alt="GitHub Stats" />
-  <img height="180em" src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=Mondrita-Dutta&layout=compact&bg_color=135,0e0714,1c0c2b,2e1240&title_color=fbbf24&text_color=e2e8f0&border_color=4a1d66&hide=makefile,dtrace" alt="Most Used Languages" />
+  <img height="180em" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Mondrita-Dutta&theme=aura" alt="Repos per Language" />
 </div>
 
 <br/>
@@ -95,18 +105,11 @@
   <img src="https://streak-stats.demolab.com/?user=Mondrita-Dutta&background=135,0E0714,1C0C2B,2E1240&border=4A1D66&stroke=4A1D66&ring=FBBF24&fire=F59E0B&currStreakNum=EEF2F7&sideNums=E2E8F0&currStreakLabel=FBBF24&sideLabels=FBBF24&dates=CBD5E1" alt="GitHub Streak" />
 </div>
 
-<br/>
-
-<div align="center">
-  <img height="180em" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Mondrita-Dutta&theme=aura" alt="Repos per Language" />
-  <img height="180em" src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=Mondrita-Dutta&theme=aura&utcOffset=5.5" alt="Productive Time (IST)" />
-</div>
-
 ---
 
 <div align="center">
 
 > *"It's better to face a difficult truth than to live comfortably with a beautiful lie."*
 
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:2e1240,50:1c0c2b,100:0e0714&height=100&section=footer" alt="Footer Banner" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:b45309,50:f59e0b,100:fbbf24&height=100&section=footer" alt="Footer Banner" />
 </div>
