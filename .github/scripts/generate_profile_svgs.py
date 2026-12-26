@@ -421,10 +421,10 @@ def generate_fish_svg(grid: List[List[dict]], cal: dict) -> str:
     row_step = 3.1
 
     active_colors = {
-        1: ("#0e7490", "#22d3ee"),
-        2: ("#0284c7", "#38bdf8"),
-        3: ("#6d28d9", "#a78bfa"),
-        4: ("#be185d", "#f472b6"),
+        1: ("#5c267d", "#a855f7"),
+        2: ("#b45309", "#f59e0b"),
+        3: ("#d97706", "#fbbf24"),
+        4: ("#f59e0b", "#eef2f7"),
     }
 
     cell_elems: List[str] = []
@@ -450,7 +450,7 @@ def generate_fish_svg(grid: List[List[dict]], cal: dict) -> str:
                 if k_gone <= k_pre:
                     k_gone = round(k_pre + 0.002, 4)
                 cell_elems.append(
-                    f'  <rect x="{x}" y="{y}" width="{cell}" height="{cell}" rx="2.6" fill="#1e293b" stroke="#334155" stroke-width="0.5">'
+                    f'  <rect x="{x}" y="{y}" width="{cell}" height="{cell}" rx="2.6" fill="#221233" stroke="#3b1d54" stroke-width="0.5">'
                     f'<animate attributeName="opacity" values="1;1;0;0;1;1" keyTimes="0;{k_pre};{k_gone};0.955;0.992;1" dur="{total_dur}s" repeatCount="indefinite" />'
                     f'</rect>'
                 )
@@ -507,14 +507,14 @@ def generate_fish_svg(grid: List[List[dict]], cal: dict) -> str:
     return f'''<svg xmlns="http://www.w3.org/2000/svg" width="900" height="248" viewBox="0 0 900 248" role="img" aria-label="Animated fish eating only empty days on {USERNAME} contribution graph">
   <defs>
     <linearGradient id="oceanGrad" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#050914" />
-      <stop offset="55%" stop-color="#0b1528" />
-      <stop offset="100%" stop-color="#17153b" />
+      <stop offset="0%" stop-color="#0e0714" />
+      <stop offset="55%" stop-color="#1c0c2b" />
+      <stop offset="100%" stop-color="#2e1240" />
     </linearGradient>
     <linearGradient id="fishBody" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#c084fc" />
-      <stop offset="55%" stop-color="#38bdf8" />
-      <stop offset="100%" stop-color="#22d3ee" />
+      <stop offset="0%" stop-color="#e2e8f0" />
+      <stop offset="45%" stop-color="#fcd34d" />
+      <stop offset="100%" stop-color="#f59e0b" />
     </linearGradient>
   </defs>
   <style>
@@ -525,63 +525,63 @@ def generate_fish_svg(grid: List[List[dict]], cal: dict) -> str:
     .bubble {{ animation: bubbleFloat 3.4s ease-in infinite; }}
   </style>
 
-  <!-- Dark Gradient Ocean Panel -->
-  <rect x="1" y="1" width="898" height="246" rx="16" fill="url(#oceanGrad)" stroke="#312e81" stroke-width="1.5" />
+  <!-- Dark Gradient Aubergine Panel -->
+  <rect x="1" y="1" width="898" height="246" rx="16" fill="url(#oceanGrad)" stroke="#4a1d66" stroke-width="1.5" />
 
   <!-- Header HUD -->
-  <text x="28" y="36" fill="#38bdf8" font-size="16" font-weight="700" font-family="Segoe UI, Ubuntu, sans-serif" letter-spacing="0.6">EMPTY-DAY HUNTER</text>
-  <text x="28" y="54" fill="#94a3b8" font-size="11.5" font-family="Segoe UI, Ubuntu, sans-serif">Swims across the calendar &amp; eats only 0-commit days — active contribution days stay untouched</text>
+  <text x="28" y="36" fill="#fbbf24" font-size="16" font-weight="700" font-family="Segoe UI, Ubuntu, sans-serif" letter-spacing="0.6">EMPTY-DAY HUNTER</text>
+  <text x="28" y="54" fill="#cbd5e1" font-size="11.5" font-family="Segoe UI, Ubuntu, sans-serif">Swims across the calendar &amp; eats only 0-commit days — active contribution days stay untouched</text>
 
   <!-- Counters -->
-  <rect x="598" y="20" width="134" height="28" rx="8" fill="#0f172a" stroke="#06b6d4" stroke-width="1" />
-  <text x="665" y="38" text-anchor="middle" fill="#38bdf8" font-size="11" font-weight="600" font-family="Segoe UI, Ubuntu, sans-serif">Active Preserved: {cal["active_days"]}</text>
+  <rect x="598" y="20" width="134" height="28" rx="8" fill="#160a22" stroke="#f59e0b" stroke-width="1" />
+  <text x="665" y="38" text-anchor="middle" fill="#fcd34d" font-size="11" font-weight="600" font-family="Segoe UI, Ubuntu, sans-serif">Active Preserved: {cal["active_days"]}</text>
 
-  <rect x="742" y="20" width="130" height="28" rx="8" fill="#0f172a" stroke="#a855f7" stroke-width="1" />
-  <text x="807" y="38" text-anchor="middle" fill="#c084fc" font-size="11" font-weight="600" font-family="Segoe UI, Ubuntu, sans-serif">Empty Eaten: {cal["empty_days"]}</text>
+  <rect x="742" y="20" width="130" height="28" rx="8" fill="#160a22" stroke="#cbd5e1" stroke-width="1" />
+  <text x="807" y="38" text-anchor="middle" fill="#eef2f7" font-size="11" font-weight="600" font-family="Segoe UI, Ubuntu, sans-serif">Empty Eaten: {cal["empty_days"]}</text>
 
   <!-- Subtle Ambient Bubbles -->
-  <circle cx="110" cy="215" r="2.2" fill="#38bdf8" class="bubble" />
-  <circle cx="320" cy="220" r="1.8" fill="#818cf8" class="bubble" style="animation-delay:1.1s;" />
-  <circle cx="560" cy="218" r="2.4" fill="#22d3ee" class="bubble" style="animation-delay:2.0s;" />
-  <circle cx="790" cy="214" r="1.9" fill="#c084fc" class="bubble" style="animation-delay:0.6s;" />
+  <circle cx="110" cy="215" r="2.2" fill="#e2e8f0" class="bubble" />
+  <circle cx="320" cy="220" r="1.8" fill="#fbbf24" class="bubble" style="animation-delay:1.1s;" />
+  <circle cx="560" cy="218" r="2.4" fill="#cbd5e1" class="bubble" style="animation-delay:2.0s;" />
+  <circle cx="790" cy="214" r="1.9" fill="#f59e0b" class="bubble" style="animation-delay:0.6s;" />
 
   <!-- Contribution Grid -->
 {chr(10).join(cell_elems)}
 
-  <!-- Animated Neon Fish -->
+  <!-- Animated Marigold & Ice-Silver Fish -->
   <g>
     <animateMotion path="{poly_path}" keyPoints="{kp_str}" keyTimes="{kt_str}" calcMode="linear" dur="{total_dur}s" repeatCount="indefinite" />
     <g>
       <animateTransform attributeName="transform" type="scale" values="{flip_vals_str}" keyTimes="{flip_times_str}" calcMode="discrete" dur="{total_dur}s" repeatCount="indefinite" />
       <!-- Tail Fin (wags) -->
-      <polygon points="-10,0 -18,-6 -16,0 -18,6" fill="#a855f7">
+      <polygon points="-10,0 -18,-6 -16,0 -18,6" fill="#d97706">
         <animateTransform attributeName="transform" type="rotate" values="-14 -10 0; 14 -10 0; -14 -10 0" dur="0.45s" repeatCount="indefinite" />
       </polygon>
       <!-- Dorsal Fin -->
-      <polygon points="-4,-5 2,-10 5,-4" fill="#818cf8" />
+      <polygon points="-4,-5 2,-10 5,-4" fill="#cbd5e1" />
       <!-- Main Body -->
       <ellipse cx="0" cy="0" rx="10.5" ry="6.8" fill="url(#fishBody)" />
       <!-- Chomping Mouth Wedge -->
-      <polygon points="10.5,0 4,-3.5 4,3.5" fill="#0b1528">
+      <polygon points="10.5,0 4,-3.5 4,3.5" fill="#160a22">
         <animate attributeName="points" values="10.5,0 4,-3.8 4,3.8; 10.5,0 5,-0.6 5,0.6; 10.5,0 4,-3.8 4,3.8" dur="0.4s" repeatCount="indefinite" />
       </polygon>
       <!-- Glowing Eye -->
-      <circle cx="4.5" cy="-2.4" r="1.6" fill="#f8fafc" />
-      <circle cx="5.0" cy="-2.4" r="0.8" fill="#0f172a" />
+      <circle cx="4.5" cy="-2.4" r="1.6" fill="#eef2f7" />
+      <circle cx="5.0" cy="-2.4" r="0.8" fill="#0e0714" />
     </g>
   </g>
 
   <!-- Bottom Legend -->
-  <rect x="28" y="206" width="10" height="10" rx="2.2" fill="#1e293b" stroke="#334155" stroke-width="0.6" />
-  <text x="44" y="215" fill="#94a3b8" font-size="10.5" font-family="Segoe UI, Ubuntu, sans-serif">Empty Day (eaten)</text>
+  <rect x="28" y="206" width="10" height="10" rx="2.2" fill="#221233" stroke="#3b1d54" stroke-width="0.6" />
+  <text x="44" y="215" fill="#cbd5e1" font-size="10.5" font-family="Segoe UI, Ubuntu, sans-serif">Empty Day (eaten)</text>
 
-  <rect x="165" y="206" width="10" height="10" rx="2.2" fill="#0e7490" />
-  <rect x="179" y="206" width="10" height="10" rx="2.2" fill="#0284c7" />
-  <rect x="193" y="206" width="10" height="10" rx="2.2" fill="#6d28d9" />
-  <rect x="207" y="206" width="10" height="10" rx="2.2" fill="#be185d" />
-  <text x="224" y="215" fill="#cbd5e1" font-size="10.5" font-family="Segoe UI, Ubuntu, sans-serif">Active Contributions (untouched)</text>
+  <rect x="165" y="206" width="10" height="10" rx="2.2" fill="#5c267d" />
+  <rect x="179" y="206" width="10" height="10" rx="2.2" fill="#b45309" />
+  <rect x="193" y="206" width="10" height="10" rx="2.2" fill="#d97706" />
+  <rect x="207" y="206" width="10" height="10" rx="2.2" fill="#f59e0b" />
+  <text x="224" y="215" fill="#eef2f7" font-size="10.5" font-family="Segoe UI, Ubuntu, sans-serif">Active Contributions (untouched)</text>
 
-  <text x="872" y="215" text-anchor="end" fill="#64748b" font-size="10.5" font-family="Segoe UI, Ubuntu, sans-serif">Auto-synced daily via GitHub Actions</text>
+  <text x="872" y="215" text-anchor="end" fill="#94a3b8" font-size="10.5" font-family="Segoe UI, Ubuntu, sans-serif">Auto-synced daily via GitHub Actions</text>
 </svg>
 '''
 

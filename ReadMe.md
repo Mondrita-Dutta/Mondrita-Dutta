@@ -6,7 +6,7 @@
   <a href="https://linkedin.com/in/mondrita-dutta"><img src="https://img.shields.io/badge/LinkedIn-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
   <a href="https://x.com/MondritaDutta"><img src="https://img.shields.io/badge/X-000000.svg?style=for-the-badge&logo=X&logoColor=white" alt="X" /></a>
   <a href="mailto:mondritadebayan123@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
-  <img src="https://komarev.com/ghpvc/?username=Mondrita-Dutta&label=Profile%20Views&color=1e1b4b&style=for-the-badge" alt="Profile Views" />
+  <img src="https://komarev.com/ghpvc/?username=Mondrita-Dutta&label=Profile%20Views&color=2e1240&style=for-the-badge" alt="Profile Views" />
 </p>
 
 ---
@@ -39,7 +39,7 @@
 ![Seaborn](https://img.shields.io/badge/Seaborn-Statistical%20Plots-3776AB?style=flat&logo=python&logoColor=white)
 ![Gemini / Gemma](https://img.shields.io/badge/Gemini%20%2F%20Gemma-AI%20%26%20LLMs-8E75B2?style=flat&logo=googlegemini&logoColor=white)
 ![FastAPI](https://img.shields.io/badge/FastAPI-REST%20APIs-009688?style=flat&logo=fastapi&logoColor=white)
-![Stellar](https://img.shields.io/badge/Stellar-Web3%20%26%20dApps-1A1B27?style=flat&logo=stellar&logoColor=white)
+![Stellar](https://img.shields.io/badge/Stellar-Web3%20%26%20dApps-2e1240?style=flat&logo=stellar&logoColor=fbbf24)
 
 <br/>
 
@@ -85,21 +85,21 @@
 ## 📊 Dark Gradient Analytics Panels
 
 <div align="center">
-  <img height="180em" src="https://github-readme-stats-fast.vercel.app/api?username=Mondrita-Dutta&show_icons=true&bg_color=135,050814,0f172a,1e1b4b&title_color=70a5fd&text_color=cbd5e1&icon_color=bf91f3&border_color=312e81&include_all_commits=true&count_private=true" alt="GitHub Stats" />
-  <img height="180em" src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=Mondrita-Dutta&layout=compact&bg_color=135,050814,0f172a,1e1b4b&title_color=70a5fd&text_color=cbd5e1&border_color=312e81&hide=makefile,dtrace" alt="Most Used Languages" />
+  <img height="180em" src="https://github-readme-stats-fast.vercel.app/api?username=Mondrita-Dutta&show_icons=true&bg_color=135,0e0714,1c0c2b,2e1240&title_color=fbbf24&text_color=e2e8f0&icon_color=f59e0b&border_color=4a1d66&include_all_commits=true&count_private=true" alt="GitHub Stats" />
+  <img height="180em" src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=Mondrita-Dutta&layout=compact&bg_color=135,0e0714,1c0c2b,2e1240&title_color=fbbf24&text_color=e2e8f0&border_color=4a1d66&hide=makefile,dtrace" alt="Most Used Languages" />
 </div>
 
 <br/>
 
 <div align="center">
-  <img src="https://streak-stats.demolab.com/?user=Mondrita-Dutta&background=135,050814,0F172A,1E1B4B&border=312E81&stroke=312E81&ring=70A5FD&fire=BF91F3&currStreakNum=E2E8F0&sideNums=E2E8F0&currStreakLabel=70A5FD&sideLabels=70A5FD&dates=94A3B8" alt="GitHub Streak" />
+  <img src="https://streak-stats.demolab.com/?user=Mondrita-Dutta&background=135,0E0714,1C0C2B,2E1240&border=4A1D66&stroke=4A1D66&ring=FBBF24&fire=F59E0B&currStreakNum=EEF2F7&sideNums=E2E8F0&currStreakLabel=FBBF24&sideLabels=FBBF24&dates=CBD5E1" alt="GitHub Streak" />
 </div>
 
 <br/>
 
 <div align="center">
-  <img height="180em" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Mondrita-Dutta&theme=tokyonight" alt="Repos per Language" />
-  <img height="180em" src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=Mondrita-Dutta&theme=tokyonight&utcOffset=5.5" alt="Productive Time (IST)" />
+  <img height="180em" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Mondrita-Dutta&theme=aura" alt="Repos per Language" />
+  <img height="180em" src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=Mondrita-Dutta&theme=aura&utcOffset=5.5" alt="Productive Time (IST)" />
 </div>
 
 ---
@@ -108,5 +108,5 @@
 
 > *"It's better to face a difficult truth than to live comfortably with a beautiful lie."*
 
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1e1b4b,50:0f172a,100:050814&height=100&section=footer" alt="Footer Banner" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:2e1240,50:1c0c2b,100:0e0714&height=100&section=footer" alt="Footer Banner" />
 </div>
