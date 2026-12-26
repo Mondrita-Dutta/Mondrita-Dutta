@@ -1347,9 +1347,9 @@
   <polygon points="748.06,380.67 753.99,383.63 753.99,386.13 748.06,383.17" fill="#111827" />
   <polygon points="753.99,383.63 764.13,378.56 764.13,381.06 753.99,386.13" fill="#0c1220" />
   <polygon points="758.2,375.6 764.13,378.56 753.99,383.63 748.06,380.67" fill="#172033" />
-  <polygon points="735.06,365.69 740.99,368.65 740.99,392.63 735.06,389.67" fill="#0284c7" />
-  <polygon points="740.99,368.65 751.13,363.58 751.13,387.56 740.99,392.63" fill="#0369a1" />
-  <polygon points="745.2,360.62 751.13,363.58 740.99,368.65 735.06,365.69" fill="#38bdf8" />
+  <polygon points="735.06,361.25 740.99,364.21 740.99,392.63 735.06,389.67" fill="#0284c7" />
+  <polygon points="740.99,364.21 751.13,359.14 751.13,387.56 740.99,392.63" fill="#0369a1" />
+  <polygon points="745.2,356.18 751.13,359.14 740.99,364.21 735.06,361.25" fill="#38bdf8" />
 
   <!-- Left Dark Gradient Stats HUD Panel -->
   <rect x="26" y="26" width="290" height="388" rx="14" fill="url(#panelGrad)" stroke="#334155" stroke-width="1.2" />
@@ -1359,7 +1359,7 @@
 
   <!-- 2x2 Stat Cards -->
   <rect x="46" y="108" width="118" height="62" rx="10" fill="#0f172a" stroke="#1e293b" />
-  <text x="58" y="136" fill="#38bdf8" font-size="22" font-weight="700" font-family="Segoe UI, Ubuntu, sans-serif">405</text>
+  <text x="58" y="136" fill="#38bdf8" font-size="22" font-weight="700" font-family="Segoe UI, Ubuntu, sans-serif">406</text>
   <text x="58" y="156" fill="#94a3b8" font-size="10.5" font-family="Segoe UI, Ubuntu, sans-serif">12-Mo Contribs</text>
 
   <rect x="178" y="108" width="118" height="62" rx="10" fill="#0f172a" stroke="#1e293b" />
